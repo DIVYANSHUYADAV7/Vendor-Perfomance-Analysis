@@ -58,7 +58,7 @@ Vendor-Performance-Analysis/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/Vendor-Performance-Analysis.git
+git clone https://github.com/DIVYANSUYYADAV7/Vendor-Performance-Analysis.git
 cd Vendor-Performance-Analysis
 ```
 
